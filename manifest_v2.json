@@ -1,0 +1,43 @@
+{
+  "item": {
+    "id": "io.github.fovikhao2010.chat",
+    "restype": "quick_app",
+    "name": "奶龙聊天",
+    "description": "奶龙聊天——手腕上的 AI 陪伴。陪伴、助手、学习、心情四种模式，九键/26 键打字、手写、快捷语，抬手就能和奶龙聊。\n\n【付费说明】本应用售价 ¥3.99，无试用。购买方式：点本页链接表单里的「购买激活码」，在爱发电购买激活码，在手表上输入 8 位激活码解锁，一码一机（换表/重装无法激活时联系作者解绑）。激活需要手表连接手机蓝牙联网。\n\n【重要：需要自备 API】聊天回复由你自己的 OpenAI 兼容 API 生成，不连接作者本人，作者也看不到你的聊天内容。激活后在「API 设置」里选服务商（预设 DeepSeek、智谱 GLM、OpenAI、硅基流动，也可自定义接口地址和模型名），填入你自己的 API Key 即可聊天。API 费用由对应服务商向你收取，与本应用售价无关；没有 API Key 将无法聊天，请确认能自备后再购买。API Key 只保存在你的手表本地。聊天同样需要手表连手机蓝牙联网。手写识别需要支持看图的模型，不支持的模型请用打字。\n\n功能：四种聊天模式（不同性格与回答风格）、多会话与收藏、九键拼音/26 键/手写/快捷语输入、摸摸计数与陪伴天数、呼吸放松/计时器/心情打卡小工具。",
+    "preview": [
+      "media/preview1.png",
+      "media/preview2.png",
+      "media/preview3.png",
+      "media/preview-ip.png"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover-v3.png",
+    "author": [
+      {
+        "name": "z6wnhnr27s",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "购买激活码",
+      "url": "https://ifdian.net/item/e7c42d68034911f2ad91525400c8052f",
+      "icon": "key"
+    }
+  ],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/nailong-chat-v1.0.0.rpk",
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首个版本：四种聊天模式、九键/26键/手写/快捷语输入，玩家自备 OpenAI 兼容 API，激活码付费解锁（无试用）。"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
